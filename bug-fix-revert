@@ -1,0 +1,27 @@
+curl https://api.github.com/repos/yukthigowda21s/simple-interest-calculator/pulls
+
+[
+  {
+    "number": 1,
+    "title": "Bug fix - typo correction",
+    "state": "open",
+    "user": {
+      "login": "yukthigowda21s"
+    },
+    "head": {
+      "label": "yukthigowda21s:bug-fix-typo",
+      "repo": {
+        "full_name": "yukthigowda21s/simple-interest-calculator",
+        "fork": true
+      }
+    },
+    "base": {
+      "label": "ibm-developer-skills-network:main",
+      "repo": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    },
+    "html_url": "https://github.com/yukthigowda21s/simple-interest-calculator/pull/1"
+  }
+]
+Pull request was created from forked repository yukthigowda21s/simple-interest-calculator
